@@ -15,7 +15,7 @@ public class Task1 {
     }
 
     private static void testDictionary(){
-        hashtab table=new hashtab();
+        Hashtab table=new Hashtab();
         String[] keys={"Alex","Ivan","Maria","Anna","Dmitry","Olga","Sergey","Pavel","Elena","Maxim"};
 
         for(int i=0;i<keys.length;i++){
@@ -45,7 +45,7 @@ public class Task1 {
 
     private static void testCollisions(){
         System.out.println("\nПроверка коллизий:");
-        hashtab table=new hashtab();
+        Hashtab table=new Hashtab();
 
         check(table.hashtabHash("Aa")==table.hashtabHash("BB") &&
                 table.hashtabHash("BB")==table.hashtabHash("C#"),"совпадение индексов");
@@ -77,7 +77,7 @@ public class Task1 {
 
     private static void testErrors(){
         System.out.println("\nДополнительные проверки:");
-        hashtab table=new hashtab();
+        Hashtab table=new Hashtab();
 
         check(table.hashtabLookup("Alex")==null,"поиск в пустой таблице");
         check(!table.hashtabDelete("Alex"),"удаление из пустой таблицы");

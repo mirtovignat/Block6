@@ -1,6 +1,6 @@
 package practice27;
 
-public class hashtab {
+public class Hashtab {
     private Node[] table;
 
     private static class Node {
@@ -14,7 +14,7 @@ public class hashtab {
         }
     }
 
-    public hashtab(){
+    public Hashtab(){
         hashtabInit();
     }
 
